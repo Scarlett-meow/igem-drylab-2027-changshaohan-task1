@@ -1,0 +1,9 @@
+# Reconstructed environment template, not an export of the original environment.
+# Vina 1.2.7 was used separately as a Windows executable; add it to PATH.
+name: igem4ey7
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - openbabel
+  - pymol-open-source
